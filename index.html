@@ -4,125 +4,13 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>FinGrow</title>
-  <style>
-    :root {
-      --green: #1f7a5c;
-      --dark: #1d2b27;
-      --light: #f4f7f5;
-      --white: #ffffff;
-      --muted: #5d6b66;
-    }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
-      font-family: Arial, sans-serif;
-      color: var(--dark);
-      background: var(--light);
-      line-height: 1.6;
-    }
-    header {
-      background: var(--white);
-      border-bottom: 1px solid #dde5e1;
-      position: sticky;
-      top: 0;
-    }
-    nav {
-      max-width: 1000px;
-      margin: auto;
-      padding: 16px 20px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 12px;
-    }
-    .logo { font-weight: bold; font-size: 1.4rem; color: var(--green); }
-    nav a {
-      color: var(--dark);
-      text-decoration: none;
-      margin-left: 18px;
-    }
-    nav a:hover { color: var(--green); }
-    .hero {
-      background: var(--green);
-      color: var(--white);
-      text-align: center;
-      padding: 80px 20px;
-    }
-    .hero h1 { font-size: 2.4rem; margin-bottom: 12px; }
-    .hero p { font-size: 1.1rem; max-width: 600px; margin: auto; }
-    .btn {
-      display: inline-block;
-      margin-top: 24px;
-      background: var(--white);
-      color: var(--green);
-      padding: 12px 24px;
-      border-radius: 6px;
-      text-decoration: none;
-      font-weight: bold;
-    }
-    section {
-      max-width: 1000px;
-      margin: auto;
-      padding: 60px 20px;
-    }
-    h2 { font-size: 1.8rem; margin-bottom: 20px; color: var(--green); }
-    .cards {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 20px;
-    }
-    .card {
-      background: var(--white);
-      padding: 24px;
-      border-radius: 8px;
-      border: 1px solid #dde5e1;
-    }
-    .card h3 { margin-bottom: 8px; }
-    .card p { color: var(--muted); }
-    .calc {
-      background: var(--white);
-      padding: 30px;
-      border-radius: 8px;
-      border: 1px solid #dde5e1;
-      display: grid;
-      gap: 14px;
-      max-width: 500px;
-    }
-    .calc label { font-weight: bold; }
-    .calc input {
-      width: 100%;
-      padding: 10px;
-      border: 1px solid #c7d3ce;
-      border-radius: 6px;
-      font-size: 1rem;
-    }
-    .calc button {
-      padding: 12px;
-      background: var(--green);
-      color: var(--white);
-      border: none;
-      border-radius: 6px;
-      font-size: 1rem;
-      cursor: pointer;
-    }
-    .result {
-      font-size: 1.3rem;
-      font-weight: bold;
-      color: var(--green);
-    }
-    footer {
-      text-align: center;
-      padding: 24px;
-      color: var(--muted);
-      border-top: 1px solid #dde5e1;
-    }
-  </style>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
   <header>
     <nav>
-      <div class="logo">FinGrow</div>
+      <a class="logo" href="index.html">FinGrow</a>
       <div>
         <a href="#lessons">Lessons</a>
         <a href="#calculator">Calculator</a>
@@ -142,16 +30,18 @@
       <h2>Lessons</h2>
       <div class="cards">
         <div class="card">
-          <h3>Build an emergency fund</h3>
+          <h3><a href="emergency-fund.html">Build an emergency fund</a></h3>
           <p>Learn how much to save and where to keep it safe.</p>
         </div>
         <div class="card">
           <h3>Manage debt</h3>
           <p>Understand interest and pay off what you owe faster.</p>
+          <span class="tag">Coming soon</span>
         </div>
         <div class="card">
           <h3>Start investing</h3>
           <p>See how compound interest can grow small savings over time.</p>
+          <span class="tag">Coming soon</span>
         </div>
       </div>
     </section>
