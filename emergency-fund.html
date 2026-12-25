@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Build an Emergency Fund | FinGrow</title>
+  <style>
+    body { font-family: Arial, sans-serif; color: #1d2b27; background: #f4f7f5; line-height: 1.6; margin: 0; }
+    header { background: #1f7a5c; color: #fff; padding: 20px; }
+    header a { color: #fff; text-decoration: none; }
+    main { max-width: 700px; margin: auto; padding: 30px 20px; }
+    h1 { color: #1f7a5c; }
+    .box { background: #fff; border: 1px solid #dde5e1; border-radius: 8px; padding: 20px; margin-top: 20px; }
+    button { background: #1f7a5c; color: #fff; border: none; padding: 10px 18px; border-radius: 6px; cursor: pointer; font-size: 1rem; }
+    .feedback { font-weight: bold; margin-top: 12px; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <a href="index.html">&larr; Back to FinGrow</a>
+  </header>
+
+  <main>
+    <h1>Build an Emergency Fund</h1>
+
+    <div class="box">
+      <h2>Why it matters</h2>
+      <p>An emergency fund is money you keep aside for surprises, like a medical bill, a car repair, or losing your job. It stops you from borrowing when something unexpected happens.</p>
+    </div>
+
+    <div class="box">
+      <h2>How much to save</h2>
+      <p>A common goal is 3 to 6 months of essential expenses, such as rent, food, transport, and bills.</p>
+      <p>Start small. Even saving a little each month builds the habit.</p>
+    </div>
+
+    <div class="box">
+      <h2>Quick check</h2>
+      <p>If your monthly essential expenses are 8,000 EGP, what is a 3-month emergency fund target?</p>
+      <button id="a">12,000 EGP</button>
+      <button id="b">24,000 EGP</button>
+      <p class="feedback" id="feedback"></p>
+    </div>
+  </main>
+
+  <script>
+    const feedback = document.getElementById("feedback");
+
+    document.getElementById("a").addEventListener("click", function () {
+      feedback.textContent = "Not quite. Three months of 8,000 EGP is 24,000 EGP.";
+      feedback.style.color = "#b03a2e";
+    });
+
+    document.getElementById("b").addEventListener("click", function () {
+      feedback.textContent = "Correct! 3 x 8,000 = 24,000 EGP.";
+      feedback.style.color = "#1f7a5c";
+    });
+  </script>
+
+</body>
+</html>
